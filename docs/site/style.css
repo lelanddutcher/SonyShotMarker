@@ -145,3 +145,19 @@ footer p{max-width:80ch}
   .cam{padding:10px;gap:10px;border-radius:16px}
   .keys{width:60px;font-size:.76rem}.c1{width:58px;height:58px;font-size:1.3rem}
 }
+
+/* camera guides: a drawn walk through the camera's menus */
+.menus{margin:0;width:100%;display:grid;gap:12px}
+.menus ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(188px,1fr));gap:12px}
+.menus li{background:#1a1518;color:#fff;border-radius:10px;padding:12px;display:grid;gap:7px;align-content:start;font-size:.95rem;line-height:1.25}
+.menus b{font-weight:600;color:#cdbfc5;padding-bottom:3px;overflow-wrap:anywhere}
+.menus i{font-style:normal;min-height:30px;border-radius:4px;background:#2b2428}
+.menus i.on{background:#d06e8c;color:#1a0f14;font-weight:600;padding:6px 9px}
+.menus figcaption{font-size:.95rem;color:var(--muted)}
+.chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.chips a{display:block;padding:9px 16px;border-radius:999px;box-shadow:inset 0 0 0 1.5px var(--ink);color:var(--ink);text-decoration:none;font-weight:600}
+.chips a:hover{background:var(--ink);color:var(--ground)}
+.cams-t .no{color:var(--muted)}
+.cams-t .grp th{font-family:var(--display);font-size:1.35rem;padding-top:26px;border-bottom:1.5px solid var(--ink)}
+@media (max-width:520px){.menus ol{grid-template-columns:repeat(2,minmax(0,1fr))}.menus li{padding:10px;font-size:.88rem}}
+@media (prefers-color-scheme:dark){.menus li{background:#0f0b0d}}
