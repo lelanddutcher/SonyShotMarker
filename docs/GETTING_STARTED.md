@@ -223,13 +223,15 @@ No, no and no. It's free and open source, it runs entirely on your machine, and 
 phone anywhere.
 
 **Sony has an official plugin. Why this?**
-Sony's Catalyst Prepare plugin puts a large watermark over your footage unless you pay for
-Catalyst Prepare, and it's locked to Premiere versions from several years ago. Sony's own
-documentation says its Resolve version can't import Shot Marks at all.
+Sony's Catalyst Prepare plugin imports Shot Marks into Premiere, on its free plan too. It is a
+larger image-correction plugin, and exports that use its stabilization or breathing
+compensation carry a watermark without a paid plan. Sony says its Resolve version can't import
+Shot Marks at all. [Compare the two](https://lelanddutcher.github.io/SonyShotMarker/catalyst-prepare-plugin/).
 
 **Which cameras work?**
-Built and verified on the **A7S III**. The **FX3, FX30, FX6, A1 and A7 IV** write the same
-metadata and should work — not every one has been tested personally. If yours doesn't,
+Built and verified on the **A7S III**. The **FX3, FX30, A1** and other recent Sony bodies
+write the same metadata and should work — not every one has been tested personally. See the
+[camera list](https://lelanddutcher.github.io/SonyShotMarker/cameras/). If yours doesn't,
 please open an issue; that's how the list gets confirmed.
 
 **What formats?**
