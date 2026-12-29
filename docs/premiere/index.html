@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<title>How to Import Sony Shot Marks into Premiere | Sony Shot Marker</title>
+<meta name="description" content="Premiere ignores the Shot Marks your Sony camera saves. Install a free panel, select your clips and turn each mark into a clip marker in two clicks.">
+<link rel="canonical" href="https://lelanddutcher.github.io/SonyShotMarker/premiere/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ec9db6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#d97d9b" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../site/icon.png" type="image/png">
+<link rel="stylesheet" href="../site/style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sony Shot Marker">
+<meta property="og:title" content="How to Import Sony Shot Marks into Premiere | Sony Shot Marker">
+<meta property="og:description" content="Premiere ignores the Shot Marks your Sony camera saves. Install a free panel, select your clips and turn each mark into a clip marker in two clicks.">
+<meta property="og:url" content="https://lelanddutcher.github.io/SonyShotMarker/premiere/">
+<meta property="og:image" content="https://lelanddutcher.github.io/SonyShotMarker/site/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A cat with a green nose and its tongue out, above a timeline with four green markers">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Why does it say no Shot Marks were found?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Usually the button was assigned on the playback tab instead of the recording tab, or it was pressed before recording started. Transcodes and proxies also lose the marks, so point the panel at the original camera files."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "The panel isn’t in the Window menu. What now?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Quit Premiere fully and open it again, because it only looks for plugins at launch. Then check that Premiere is version 25.6 or newer."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I choose the marker colour?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes, any of Premiere’s eight clip marker colours. Green is the default."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I bring the marks in without a panel?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. The Shot Mark Embedder app writes them into a copy of each clip as standard Adobe XMP markers, and Premiere shows them on import with nothing installed. Import the copies into a clean bin, because Premiere can show cached data for a file it has seen before."
+   }
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Sony Shot Marker",
+   "item": "https://lelanddutcher.github.io/SonyShotMarker/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Premiere",
+   "item": "https://lelanddutcher.github.io/SonyShotMarker/premiere/"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="../"><img src="../site/icon.png" alt="" width="38" height="38">Sony Shot Marker</a><nav aria-label="Pages"><a href="../premiere/" aria-current="page">Premiere</a><a href="../resolve/">DaVinci Resolve</a><a href="../cameras/">Cameras</a><a href="../catalyst-prepare-plugin/">Sony’s plugin</a><a href="https://github.com/lelanddutcher/SonyShotMarker">GitHub</a></nav></div></header>
+<main>
+<div class="page-head"><div class="wrap"><h1>How to import Sony Shot Marks into Premiere</h1><p>Premiere doesn’t read Shot Marks when you import a Sony clip. This free panel finds them in the file and adds them as clip markers.</p><div class="actions"><a class="btn" href="https://github.com/lelanddutcher/SonyShotMarker/releases/download/plugins-v1.0.0/Sony-Shot-Marker-1.0.0.ccx">Download the panel (.ccx)</a></div></div></div>
+<div class="wrap sheet">
+<section><h2>Install it</h2>
+<ol class="steps">
+<li><p>Check your version. You need <strong>Premiere 25.6 or newer</strong>, on Mac or Windows.</p></li>
+<li><p>Download the <a href="https://github.com/lelanddutcher/SonyShotMarker/releases/download/plugins-v1.0.0/Sony-Shot-Marker-1.0.0.ccx">.ccx file</a> and double-click it. Creative Cloud installs it.</p></li>
+<li><p>Restart Premiere.</p></li>
+</ol>
+<p class="small">If double-clicking does nothing, quit Premiere, download the <a href="https://github.com/lelanddutcher/SonyShotMarker/releases/download/plugins-v1.0.0/Sony-Shot-Marker-1.0.0.zip">.zip</a> and run the installer inside it for your system.</p>
+</section>
+<section><h2>Add your marks</h2>
+<div class="two"><ol class="steps">
+<li><p>Import your Sony clips as usual.</p></li>
+<li><p>Open <strong>Window &gt; Extensions &gt; Sony Shot Marker</strong>.</p></li>
+<li><p>Select clips in the Project panel. With nothing selected, it checks the whole project.</p></li>
+<li><p>Press <strong>Scan</strong>. It lists the marks and timecodes and changes nothing.</p></li>
+<li><p>Press <strong>Apply Shot Marks</strong>.</p></li>
+</ol>
+<figure class="shot"><img src="../site/premiere-panel.webp" width="578" height="448" loading="lazy" alt="The Sony Shot Marker panel in Premiere, with Scan and Apply Shot Marks buttons"><figcaption>Also mark automatic Rec Start / Rec End is off by default. The camera adds those two to every clip.</figcaption></figure></div>
+</section>
+<section><h2>Where the markers show up</h2>
+<p>They are clip markers, so they stay with the clip wherever you cut it in. Open the clip in the Source Monitor to see them on the ruler, or use the Markers panel for a list with the source timecode of each one.</p>
+<figure class="shot"><img src="../site/premiere-markers.webp" width="770" height="332" loading="lazy" alt="Four Sony Shot Marks as clip markers in Premiere"></figure></section>
+<section><h2>Questions</h2><div class="faq">
+<details><summary>Why does it say no Shot Marks were found?</summary><p>Usually the button was assigned on the playback tab instead of the recording tab, or it was pressed before recording started. Transcodes and proxies also lose the marks, so point the panel at the original camera files.</p></details>
+<details><summary>The panel isn’t in the Window menu. What now?</summary><p>Quit Premiere fully and open it again, because it only looks for plugins at launch. Then check that Premiere is version 25.6 or newer.</p></details>
+<details><summary>Can I choose the marker colour?</summary><p>Yes, any of Premiere’s eight clip marker colours. Green is the default.</p></details>
+<details><summary>Can I bring the marks in without a panel?</summary><p>Yes. The Shot Mark Embedder app writes them into a copy of each clip as standard Adobe XMP markers, and Premiere shows them on import with nothing installed. Import the copies into a clean bin, because Premiere can show cached data for a file it has seen before.</p></details>
+</div></section>
+<section><h2>Other ways to do it</h2><p>Sony’s own plugin also imports Shot Marks into Premiere. <a href="../catalyst-prepare-plugin/">See how the two compare</a>. Editing in Resolve? <a href="../resolve/">Use the Resolve panel</a>.</p></section>
+</div></main>
+<footer><div class="wrap">
+<nav aria-label="Project"><a href="https://github.com/lelanddutcher/SonyShotMarker">Source code</a><a href="https://github.com/lelanddutcher/SonyShotMarker/releases">All downloads</a><a href="https://github.com/lelanddutcher/SonyShotMarker/issues">Report a problem</a><a href="https://github.com/lelanddutcher/SonyShotMarker/blob/main/LICENSE">MIT License</a></nav>
+<p>Made by <a href="https://lelanddutcher.com">Leland Dutcher</a>. An independent project, not made or endorsed by Sony, Adobe or Blackmagic Design. Their product names are trademarks of their owners.</p>
+</div></footer>
+
+</body>
+</html>
