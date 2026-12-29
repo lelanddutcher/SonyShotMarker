@@ -1,4 +1,12 @@
-# Shot Mark Embedder
+# Sony Shot Marker
+
+**Sony Shot Marker is a free, open-source plugin that imports Sony camera Shot Marks into
+Premiere and DaVinci Resolve as clip markers.** It reads the marks from your original files
+and never changes them. Mac and Windows.
+
+**[Website and setup guides](https://lelanddutcher.github.io/SonyShotMarker/)** ·
+**[Download](https://github.com/lelanddutcher/SonyShotMarker/releases)** ·
+**[Which Sony cameras have Shot Marks](https://lelanddutcher.github.io/SonyShotMarker/cameras/)**
 
 Your Sony can drop a frame-accurate marker while you're rolling. Hit C1 mid-take and it
 flags the exact frame — the moment the dog finally sat, the take where the line landed. It's
@@ -43,8 +51,7 @@ That matters more than it sounds:
 - **Nobody needs the plugin.** Not the assistant, not the colourist, not the editor you're
   handing off to on a Friday. They open the file, the markers are there.
 - **It survives version changes.** Plugin APIs get deprecated — Adobe has done it twice in
-  a decade, and Sony's own Catalyst plugin is a fossil because of it. A marker written into
-  the file is still a marker in ten years.
+  a decade. A marker written into the file is still a marker in ten years.
 - **It travels.** Ship a drive, sync a bucket, hand over a project. The marks are *in the
   media*, not in a project database, not in a sidecar someone forgets to copy, not in a
   plugin's preferences.
@@ -66,11 +73,13 @@ what to do when something doesn't work. No command line required.
 
 Sony does have an official answer — the Catalyst Prepare Plugin for Premiere. I tried it.
 
-It puts a **giant watermark across your footage** unless you pay for Catalyst Prepare, which
-runs $100+/year. So the "free" plugin is a trial nag with your dailies as the hostage. It's
-a native C++ MediaCore plugin locked to a narrow band of Premiere versions (roughly 15.4 to
-22.4) — update Premiere and it breaks, and it has been effectively frozen for years. And
-Sony's own docs admit the Resolve version can't import Shot Marks at all.
+It does import Shot Marks into Premiere, on the free plan too. But it's a whole
+image-correction plugin: exports that use its stabilization or breathing compensation carry a
+**watermark** unless you pay for a plan, which is $14.95 a month or $149.95 a year
+([Sony's download page](https://www.sony.com/electronics/support/articles/CCCT03000), checked
+December 2026). And Sony says Shot Mark import is
+[not supported in DaVinci Resolve](https://creatorscloud.sony.net/catalog/en-us/catalyst/index.html)
+at all.
 
 For a feature that amounts to "read a number out of an XML document the camera already
 wrote," that's a bad deal.
@@ -174,9 +183,10 @@ bug where XMP appended at EOF is readable by exiftool but invisible to Premiere 
 ## Cameras
 
 Built and verified on the **A7S III** shooting XAVC-I / XAVC-S / XAVC-HS, up to 4K120. Sony
-writes Shot Marks identically across its modern XAVC bodies, so the **FX3, FX30, FX6, A1 and
-A7 IV** should all work — same `NonRealTimeMeta` document. I haven't personally tested every
-one of them. If yours doesn't read correctly, open an issue with the clip's `M01.XML` and
+writes Shot Marks identically across its modern XAVC bodies, so the **FX3, FX30, A1 and others**
+should work — same `NonRealTimeMeta` document. I haven't personally tested every one of them.
+Sony's A7 IV manual documents Shot Marks for movies too; the FX6 is unconfirmed. Here's the
+[full list of cameras](https://lelanddutcher.github.io/SonyShotMarker/cameras/). If yours doesn't read correctly, open an issue with the clip's `M01.XML` and
 I'll take a look.
 
 The panel and the Resolve script read `.MP4`, `.MOV` and `.MXF`. The app's embedding targets
