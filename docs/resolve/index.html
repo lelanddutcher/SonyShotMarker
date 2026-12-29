@@ -84,7 +84,7 @@
 </script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="../"><img src="../site/icon.png" alt="" width="38" height="38">Sony Shot Marker</a><nav aria-label="Pages"><a href="../premiere/">Premiere</a><a href="../resolve/" aria-current="page">DaVinci Resolve</a><a href="../cameras/">Cameras</a><a href="../catalyst-prepare-plugin/">Sony’s plugin</a><a href="https://github.com/lelanddutcher/SonyShotMarker">GitHub</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="../"><img src="../site/icon.png" alt="" width="38" height="38">Sony Shot Marker</a><nav aria-label="Pages"><a href="../premiere/">Premiere</a><a href="../resolve/" aria-current="page">DaVinci Resolve</a><a href="../cameras/">Camera setup</a><a href="../catalyst-prepare-plugin/">Sony’s plugin</a><a href="https://github.com/lelanddutcher/SonyShotMarker">GitHub</a></nav></div></header>
 <main>
 <div class="page-head"><div class="wrap"><h1>Import Sony Shot Marks into DaVinci Resolve</h1><p>Resolve doesn’t read Shot Marks, and Sony says its own plugin doesn’t import them there either. This free script adds them as clip markers.</p><div class="actions"><a class="btn" href="https://github.com/lelanddutcher/SonyShotMarker/releases/download/plugins-v1.0.0/Sony-Shot-Marker-Resolve-1.0.0.zip">Download with installer (.zip)</a><a class="btn alt" href="https://github.com/lelanddutcher/SonyShotMarker/releases/download/plugins-v1.0.0/SonyShotMarker.py">Just the script (.py)</a></div></div></div>
 <div class="wrap sheet">
@@ -106,6 +106,7 @@
 <section><h2>Already started cutting?</h2>
 <p>Leave <strong>Also mark clips already cut into timelines</strong> ticked. Resolve doesn’t pass a source clip’s new markers on to clips you have already edited in, so the script marks those too.</p>
 <figure class="shot"><img src="../site/resolve-markers.webp" width="1886" height="930" loading="lazy" alt="Sony Shot Marks on a source clip and on the same clip in a DaVinci Resolve timeline"></figure></section>
+<section><h2>No marks yet?</h2><p>Shot Marks are off until you give them a button. <a href="../cameras/">Find the steps for your camera</a>.</p></section>
 <section><h2>Questions</h2><div class="faq">
 <details><summary>Does it work in the free version of DaVinci Resolve?</summary><p>Yes. If your Resolve can’t open the panel window, the script still runs and prints its results in Workspace &gt; Console.</p></details>
 <details><summary>Why not import a file with the markers already inside?</summary><p>Resolve doesn’t read markers from media files, however they are written. They have to be added through its scripting menu, which is what this does.</p></details>

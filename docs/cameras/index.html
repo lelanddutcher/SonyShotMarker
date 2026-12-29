@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
-<title>Which Sony Cameras Have Shot Marks, and How to Turn Them On</title>
-<meta name="description" content="Sony Shot Marks are off until you assign a button. See the menu path, the cameras Sony lists as supported, and what is known about the A7 IV and FX6.">
+<title>Sony Shot Marks: How to Turn Them On for Every Camera</title>
+<meta name="description" content="Which Sony cameras have Shot Marks and how to set them up: step-by-step guides for the A7S III, A7 IV, FX3, FX30, ZV-E1, A6700 and more.">
 <link rel="canonical" href="https://lelanddutcher.github.io/SonyShotMarker/cameras/">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#ec9db6" media="(prefers-color-scheme: light)">
@@ -14,8 +14,8 @@
 <link rel="stylesheet" href="../site/style.css">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Sony Shot Marker">
-<meta property="og:title" content="Which Sony Cameras Have Shot Marks, and How to Turn Them On">
-<meta property="og:description" content="Sony Shot Marks are off until you assign a button. See the menu path, the cameras Sony lists as supported, and what is known about the A7 IV and FX6.">
+<meta property="og:title" content="Sony Shot Marks: How to Turn Them On for Every Camera">
+<meta property="og:description" content="Which Sony cameras have Shot Marks and how to set them up: step-by-step guides for the A7S III, A7 IV, FX3, FX30, ZV-E1, A6700 and more.">
 <meta property="og:url" content="https://lelanddutcher.github.io/SonyShotMarker/cameras/">
 <meta property="og:image" content="https://lelanddutcher.github.io/SonyShotMarker/site/og.png">
 <meta property="og:image:width" content="1200">
@@ -29,18 +29,10 @@
  "mainEntity": [
   {
    "@type": "Question",
-   "name": "Does the Sony A7 IV have Shot Marks?",
+   "name": "What is a Shot Mark?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. Sony’s A7 IV manual describes Add Shot Mark1 and Add Shot Mark2 for movies. The A7 IV isn’t on Sony’s list of cameras for its own plugin, and it hasn’t been tested with these panels yet."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Does the FX6 have Shot Marks?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "It isn’t on Sony’s list, and we couldn’t find a Sony page that confirms it. If you have one, scan a clip with the panel. Scanning changes nothing."
+    "text": "A Shot Mark is a flag that a Sony camera saves on one frame of a movie when you press a button. You can jump between marks when you play the clip on the camera, and use them to find good moments when you edit."
    }
   },
   {
@@ -56,7 +48,23 @@
    "name": "Can I add Shot Marks after recording?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "On some cameras, yes. The FX3 manual, for example, describes adding them during movie playback with a custom key."
+    "text": "On most of these cameras, yes. Set a button to Add/Delete Shot Mark1 in the playback version of the custom key menu, then press it while the clip plays."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Which Sony cameras don’t have Shot Marks?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sony’s Help Guides for the A7C, A7R IVA, A6400A, ZV-E10, ZV-1A, RX100 VIIA and FR7 don’t mention them."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does the FX6 have Shot Marks?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "We couldn’t find a Sony page that confirms it. Look for Shot Mark1 under Project, then Assignable Button."
    }
   }
  ]
@@ -76,7 +84,7 @@
   {
    "@type": "ListItem",
    "position": 2,
-   "name": "Cameras",
+   "name": "Camera setup",
    "item": "https://lelanddutcher.github.io/SonyShotMarker/cameras/"
   }
  ]
@@ -84,29 +92,26 @@
 </script>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="../"><img src="../site/icon.png" alt="" width="38" height="38">Sony Shot Marker</a><nav aria-label="Pages"><a href="../premiere/">Premiere</a><a href="../resolve/">DaVinci Resolve</a><a href="../cameras/" aria-current="page">Cameras</a><a href="../catalyst-prepare-plugin/">Sony’s plugin</a><a href="https://github.com/lelanddutcher/SonyShotMarker">GitHub</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="../"><img src="../site/icon.png" alt="" width="38" height="38">Sony Shot Marker</a><nav aria-label="Pages"><a href="../premiere/">Premiere</a><a href="../resolve/">DaVinci Resolve</a><a href="../cameras/" aria-current="page">Camera setup</a><a href="../catalyst-prepare-plugin/">Sony’s plugin</a><a href="https://github.com/lelanddutcher/SonyShotMarker">GitHub</a></nav></div></header>
 <main>
-<div class="page-head"><div class="wrap"><h1>Which Sony cameras have Shot Marks</h1><p>Sony lists 22 cameras whose Shot Marks can be imported into Premiere. On all of them you need to assign a button first.</p></div></div>
+<div class="page-head"><div class="wrap"><h1>How to turn on Shot Marks on your Sony camera</h1><p>A Shot Mark flags a frame while you record, so you can find it later. It’s off until you give it a button. Pick your camera for the exact steps.</p></div></div>
 <div class="wrap sheet">
-<section><h2>Turn Shot Marks on</h2>
-<ol class="steps">
-<li><p>On the camera, open:</p><p class="path">MENU &gt; Setup &gt; Operation Customize &gt; Custom Key/Dial Set</p></li>
-<li><p>Choose the tab for <strong>movie recording</strong>, not playback.</p></li>
-<li><p>Pick a button you can find without looking, such as C1, and set it to <strong>Add Shot Mark1</strong>. You can put <strong>Add Shot Mark2</strong> on another button.</p></li>
-<li><p>Record ten seconds and press it once. Scan that clip in <a href="../premiere/">Premiere</a> or <a href="../resolve/">Resolve</a> to check that the mark is there.</p></li>
-</ol>
-<p class="small">Menu names are from the A7S III. They can differ a little on other bodies.</p>
-</section>
-<section><h2>Cameras on Sony’s list</h2>
-<ul class="cams"><li><code>ILCE-1</code>A1<br><span class="small">firmware 2.00 or later</span></li><li><code>ILCE-1M2</code>A1 II</li><li><code>ILCE-9M3</code>A9 III</li><li><code>ILCE-7SM3</code>A7S III<br><span class="small">firmware 3.00 or later</span></li><li><code>ILCE-7RM5</code>A7R V</li><li><code>ILCE-7RM6</code>A7R VI</li><li><code>ILCE-7CR</code>A7CR</li><li><code>ILCE-7CM2</code>A7C II</li><li><code>ILCE-7M5</code>A7 V</li><li><code>ILCE-6700</code>A6700</li><li><code>ZV-E1</code>ZV-E1</li><li><code>ZV-E10M2</code>ZV-E10 II</li><li><code>ZV-1M2</code>ZV-1 II</li><li><code>ZV-1F</code>ZV-1F</li><li><code>ILME-FX2</code>FX2</li><li><code>ILME-FX3</code>FX3</li><li><code>ILME-FX3A</code>FX3A</li><li><code>ILME-FX5</code>FX5</li><li><code>ILME-FX30</code>FX30</li><li><code>DSC-RX1RM3</code>RX1R III</li><li><code>DSC-RX10M5</code>RX10 V</li><li><code>ILX-LR1</code>ILX-LR1</li></ul>
-<p class="small">Source: <a href="https://support.d-imaging.sony.co.jp/www/cscs/function/catalyst.php?fnc=1014&amp;area=gb&amp;lang=en">Sony’s compatibility page for importing Shot Marks with its own plugin</a>, checked 29 December 2026.</p>
-<p>Sony Shot Marker is tested on the <strong>A7S III</strong>, in XAVC S, XAVC HS and XAVC S-I up to 4K 120p. The others should work because Sony stores the marks the same way across these cameras. If yours doesn’t, <a href="https://github.com/lelanddutcher/SonyShotMarker/issues">open an issue</a> and attach the clip’s small <code>M01.XML</code> file.</p>
-</section>
+<section><h2>Find your camera</h2>
+<div class="scroll"><table class="cams-t"><thead><tr><th scope="col">Camera</th><th scope="col">Button</th><th scope="col">Touchscreen</th><th scope="col">Shutter button</th></tr></thead><tbody><tr class="grp"><th colspan="4" scope="colgroup">Alpha</th></tr><tr><th scope="row"><a href="a1/">A1</a></th><td>Yes, from 2.00</td><td>Yes</td><td>Yes, from 3.00</td></tr><tr><th scope="row"><a href="a1-ii/">A1 II</a></th><td>Yes</td><td>Yes</td><td>Yes</td></tr><tr><th scope="row"><a href="a9-iii/">A9 III</a></th><td>Yes</td><td>Yes</td><td>Yes, from 2.00</td></tr><tr><th scope="row"><a href="a7s-iii/">A7S III</a></th><td>Yes, from 3.00</td><td>Yes</td><td>Yes, from 4.00</td></tr><tr><th scope="row"><a href="a7r-v/">A7R V</a></th><td>Yes</td><td>Yes</td><td>Yes, from 3.00</td></tr><tr><th scope="row"><a href="a7r-vi/">A7R VI</a></th><td>Yes</td><td>Yes</td><td>Yes</td></tr><tr><th scope="row"><a href="a7-iv/">A7 IV</a></th><td>Yes</td><td>Yes</td><td>Yes, from 4.00</td></tr><tr><th scope="row"><a href="a7-v/">A7 V</a></th><td>Yes</td><td>Yes</td><td>Yes</td></tr><tr><th scope="row"><a href="a7c-ii/">A7C II</a></th><td>Yes</td><td>Yes</td><td>Yes, from 2.00</td></tr><tr><th scope="row"><a href="a7cr/">A7CR</a></th><td>Yes</td><td>Yes</td><td>Yes, from 2.00</td></tr><tr><th scope="row"><a href="a6700/">A6700</a></th><td>Yes</td><td>Yes</td><td><span class="no">No</span></td></tr><tr class="grp"><th colspan="4" scope="colgroup">Cinema Line</th></tr><tr><th scope="row"><a href="fx2/">FX2</a></th><td>Yes</td><td>Yes</td><td>Yes</td></tr><tr><th scope="row"><a href="fx3/">FX3 and FX3A</a></th><td>Yes</td><td><span class="no">No</span></td><td><span class="no">No</span></td></tr><tr><th scope="row"><a href="fx30/">FX30</a></th><td>Yes</td><td><span class="no">No</span></td><td><span class="no">No</span></td></tr><tr><th scope="row"><a href="fx5/">FX5</a></th><td>Yes</td><td><span class="no">No</span></td><td><span class="no">No</span></td></tr><tr class="grp"><th colspan="4" scope="colgroup">ZV</th></tr><tr><th scope="row"><a href="zv-e1/">ZV-E1</a></th><td>Yes</td><td>Yes</td><td>Yes, from 2.00</td></tr><tr><th scope="row"><a href="zv-e10-ii/">ZV-E10 II</a></th><td>Yes</td><td>Yes</td><td>Yes</td></tr><tr><th scope="row"><a href="zv-1-ii/">ZV-1 II</a></th><td>Yes</td><td>Yes</td><td><span class="no">No</span></td></tr><tr><th scope="row"><a href="zv-1f/">ZV-1F</a></th><td>Yes</td><td>Yes</td><td><span class="no">No</span></td></tr><tr class="grp"><th colspan="4" scope="colgroup">RX and industrial</th></tr><tr><th scope="row"><a href="rx1r-iii/">RX1R III</a></th><td>Yes</td><td>Yes</td><td>Yes</td></tr><tr><th scope="row"><a href="rx10-v/">RX10 V</a></th><td>Yes</td><td>Yes</td><td>Yes</td></tr><tr><th scope="row"><a href="ilx-lr1/">ILX-LR1</a></th><td>Yes</td><td><span class="no">No</span></td><td><span class="no">No</span></td></tr><tr class="grp"><th colspan="4" scope="colgroup">Camcorders</th></tr><tr><th scope="row"><a href="camcorders/">FX9, Z200, NX800, Z300, Z380</a></th><td>Yes</td><td><span class="no">No</span></td><td><span class="no">No</span></td></tr></tbody></table></div>
+<p class="small">Numbers are the camera software version you need. From Sony’s manual for each camera, checked 29 December 2026. Sony also keeps <a href="https://support.d-imaging.sony.co.jp/www/cscs/function/catalyst.php?fnc=1014&amp;area=gb&amp;lang=en">a list of cameras</a> whose Shot Marks its own plugin can import.</p></section>
+<section><h2>The short version</h2>
+<p>On most Alpha, FX and ZV cameras the path is the same:</p>
+<figure class="menus"><ol><li><b>MENU</b><i></i><i class="on">Setup</i><i></i><i></i></li><li><b>Setup</b><i></i><i></i><i></i><i class="on">Operation Customize</i></li><li><b>Operation Customize</b><i></i><i class="on">Custom Key/Dial Set. (movie)</i><i></i><i></i></li><li><b>Custom Key/Dial Set.</b><i></i><i></i><i></i><i class="on">Custom Button 1</i></li><li><b>Custom Button 1</b><i></i><i class="on">Add Shot Mark1</i><i></i><i></i></li></ol><figcaption>A drawing of the menus. The highlighted line is the one to choose. Other lines are left blank.</figcaption></figure>
+<p>Then press that button while you record. On the FX5 and camcorders, use <strong>Project &gt; Assignable Button</strong> instead.</p></section>
+<section><h2>Then see them in your editor</h2><p>Premiere and DaVinci Resolve don’t show Shot Marks by themselves. These free panels add them as clip markers.</p>
+<div class="actions"><a class="btn" href="../premiere/">Set it up in Premiere</a><a class="btn alt" href="../resolve/">Set it up in Resolve</a></div>
+<p class="small">Tested with A7S III clips. The other cameras should work because Sony uses the same data, but they haven’t been tested yet.</p></section>
 <section><h2>Questions</h2><div class="faq">
-<details><summary>Does the Sony A7 IV have Shot Marks?</summary><p>Yes. Sony’s A7 IV manual describes Add Shot Mark1 and Add Shot Mark2 for movies. The A7 IV isn’t on Sony’s list of cameras for its own plugin, and it hasn’t been tested with these panels yet.</p></details>
-<details><summary>Does the FX6 have Shot Marks?</summary><p>It isn’t on Sony’s list, and we couldn’t find a Sony page that confirms it. If you have one, scan a clip with the panel. Scanning changes nothing.</p></details>
+<details><summary>What is a Shot Mark?</summary><p>A Shot Mark is a flag that a Sony camera saves on one frame of a movie when you press a button. You can jump between marks when you play the clip on the camera, and use them to find good moments when you edit.</p></details>
 <details><summary>What is the difference between Shot Mark1 and Shot Mark2?</summary><p>They are two separate labels. You could use one for good takes and the other for cutaways. The panels read both and keep them apart.</p></details>
-<details><summary>Can I add Shot Marks after recording?</summary><p>On some cameras, yes. The FX3 manual, for example, describes adding them during movie playback with a custom key.</p></details>
+<details><summary>Can I add Shot Marks after recording?</summary><p>On most of these cameras, yes. Set a button to Add/Delete Shot Mark1 in the playback version of the custom key menu, then press it while the clip plays.</p></details>
+<details><summary>Which Sony cameras don’t have Shot Marks?</summary><p>Sony’s Help Guides for the A7C, A7R IVA, A6400A, ZV-E10, ZV-1A, RX100 VIIA and FR7 don’t mention them.</p></details>
+<details><summary>Does the FX6 have Shot Marks?</summary><p>We couldn’t find a Sony page that confirms it. Look for Shot Mark1 under Project, then Assignable Button.</p></details>
 </div></section>
 </div></main>
 <footer><div class="wrap">

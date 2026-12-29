@@ -6,7 +6,8 @@ and never changes them. Mac and Windows.
 
 **[Website and setup guides](https://lelanddutcher.github.io/SonyShotMarker/)** ·
 **[Download](https://github.com/lelanddutcher/SonyShotMarker/releases)** ·
-**[Which Sony cameras have Shot Marks](https://lelanddutcher.github.io/SonyShotMarker/cameras/)**
+**[Adobe Exchange](https://exchange.adobe.com/apps/cc/7e04f014/sony-shot-marker)** ·
+**[Set up your camera](https://lelanddutcher.github.io/SonyShotMarker/cameras/)**
 
 Your Sony can drop a frame-accurate marker while you're rolling. Hit C1 mid-take and it
 flags the exact frame — the moment the dog finally sat, the take where the line landed. It's
@@ -91,6 +92,17 @@ If you've never used them, this is the on-set half, and it takes one minute:
 `MENU → Setup → Operation Customize → Custom Key/Dial Set`, pick a button — C1 or the
 shutter button both work well — and assign **Add Shot Mark1**. Assign **Add Shot Mark2** to
 another button if you want a second flavour.
+
+**Step-by-step guides:**
+[A7S III](https://lelanddutcher.github.io/SonyShotMarker/cameras/a7s-iii/) ·
+[A7 IV](https://lelanddutcher.github.io/SonyShotMarker/cameras/a7-iv/) ·
+[A7 V](https://lelanddutcher.github.io/SonyShotMarker/cameras/a7-v/) ·
+[FX3](https://lelanddutcher.github.io/SonyShotMarker/cameras/fx3/) ·
+[FX30](https://lelanddutcher.github.io/SonyShotMarker/cameras/fx30/) ·
+[FX2](https://lelanddutcher.github.io/SonyShotMarker/cameras/fx2/) ·
+[ZV-E1](https://lelanddutcher.github.io/SonyShotMarker/cameras/zv-e1/) ·
+[A6700](https://lelanddutcher.github.io/SonyShotMarker/cameras/a6700/) ·
+[all 28 cameras](https://lelanddutcher.github.io/SonyShotMarker/cameras/)
 
 Then while the camera is rolling, tap it. That's the whole workflow. `Shot Mark1` and
 `Shot Mark2` are independent, so you can use them for two different meanings — keeper versus
