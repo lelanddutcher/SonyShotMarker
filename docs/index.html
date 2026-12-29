@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Sony Shot Marks in Premiere and DaVinci Resolve | Sony Shot Marker</title>
+<meta name="description" content="Free panels that turn your Sony camera’s Shot Marks into clip markers in Premiere and DaVinci Resolve. Reads your files and never changes them.">
+<link rel="canonical" href="https://lelanddutcher.github.io/SonyShotMarker/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ec9db6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#d97d9b" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="site/icon.png" type="image/png">
+<link rel="stylesheet" href="site/style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sony Shot Marker">
+<meta property="og:title" content="Sony Shot Marks in Premiere and DaVinci Resolve | Sony Shot Marker">
+<meta property="og:description" content="Free panels that turn your Sony camera’s Shot Marks into clip markers in Premiere and DaVinci Resolve. Reads your files and never changes them.">
+<meta property="og:url" content="https://lelanddutcher.github.io/SonyShotMarker/">
+<meta property="og:image" content="https://lelanddutcher.github.io/SonyShotMarker/site/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A cat with a green nose and its tongue out, above a timeline with four green markers">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "SoftwareApplication",
+ "name": "Sony Shot Marker",
+ "description": "Reads the Shot Marks a Sony camera saved in a clip and adds them as clip markers in Premiere or DaVinci Resolve.",
+ "applicationCategory": "MultimediaApplication",
+ "operatingSystem": "macOS, Windows",
+ "softwareVersion": "1.0.0",
+ "url": "https://lelanddutcher.github.io/SonyShotMarker/",
+ "downloadUrl": "https://github.com/lelanddutcher/SonyShotMarker/releases/tag/plugins-v1.0.0",
+ "image": "https://lelanddutcher.github.io/SonyShotMarker/site/og.png",
+ "license": "https://opensource.org/licenses/MIT",
+ "isAccessibleForFree": true,
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ },
+ "author": {
+  "@type": "Person",
+  "name": "Leland Dutcher",
+  "url": "https://lelanddutcher.com"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Does it change my footage?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. The Premiere and Resolve panels open your files read-only and write nothing to them. The separate Shot Mark Embedder app does write files, but only copies. Check that the copies play before you delete any original."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I use it after I have started editing?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. In Resolve, leave “Also mark clips already cut into timelines” ticked, because Resolve does not pass new source markers on to clips you have already cut in. Running it twice is safe. It only adds the marks that are missing."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does it work on proxies or transcodes?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Usually not on its own, because converters tend to drop the metadata. Use the files straight off the card, or keep the camera’s M01.XML file next to the clip and the panels will read the marks from there."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does it need an account or a connection?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. It runs on your computer, has no account and sends nothing anywhere. It is free under the MIT License."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does it work with Canon, Nikon or Panasonic?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. It reads the Shot Mark data that Sony cameras write."
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="./"><img src="site/icon.png" alt="" width="38" height="38">Sony Shot Marker</a><nav aria-label="Pages"><a href="premiere/">Premiere</a><a href="resolve/">DaVinci Resolve</a><a href="cameras/">Cameras</a><a href="catalyst-prepare-plugin/">Sony’s plugin</a><a href="https://github.com/lelanddutcher/SonyShotMarker">GitHub</a></nav></div></header>
+<main class="home">
+<div id="rig">
+<section class="hero"><div class="wrap">
+<div class="copy">
+<h1>Get your Sony Shot Marks onto the timeline</h1>
+<p>Press a button while you record and a Sony camera saves a Shot Mark on that frame. Premiere and DaVinci Resolve don’t show it. These free panels add every mark as a clip marker.</p>
+<div class="actions"><a class="btn" href="https://github.com/lelanddutcher/SonyShotMarker/releases/download/plugins-v1.0.0/Sony-Shot-Marker-1.0.0.ccx">Download for Premiere</a><a class="btn alt" href="https://github.com/lelanddutcher/SonyShotMarker/releases/download/plugins-v1.0.0/Sony-Shot-Marker-Resolve-1.0.0.zip">Download for Resolve</a></div>
+<p class="small">Mac and Windows. Premiere 25.6 or newer, free Resolve or Studio.</p>
+</div>
+<div class="cam">
+<div class="screen out" id="screen">
+<div class="cat"><img class="base" src="site/cat-in.webp" alt="A white and ginger cat with a green nose, framed on a camera screen" width="750" height="590"><div class="mouth"><img src="site/tongue.webp" alt="" width="162" height="138"></div></div>
+<div class="osd"><span class="rec" id="rec">STBY</span><span id="tc">00:00:00:00</span></div>
+<span class="flash" id="flash">Shot Mark1</span>
+</div>
+<div class="keys"><button class="c1" id="c1" type="button" disabled aria-label="C1: add a Shot Mark">C1</button><span>or press C</span></div>
+</div>
+</div></section>
+<div class="tl"><div class="wrap">
+<div class="tl-head"><p id="say" role="status">Try it. Roll the camera and mark every time the cat sticks its tongue out.</p><button class="btn" id="go" type="button" hidden>Roll camera</button></div>
+<div class="track" id="track"><svg class="nose" style="left:11%" viewBox="0 0 26 24" aria-hidden="true"><path d="M3 2h20c2.4 0 3.3 2 2 4L16 20.5c-1.5 2-4.5 2-6 0L1 6C-.3 4 .6 2 3 2z" fill="#2fa246"/><path d="M3 2h20c2.4 0 3.3 2 2 4H1C-.3 4 .6 2 3 2z" fill="#57cf70"/><path d="M1 6h8l4 16c-1.1 0-2.2-.500-3-1.5z" fill="#1d7a31"/></svg><svg class="nose" style="left:34.5%" viewBox="0 0 26 24" aria-hidden="true"><path d="M3 2h20c2.4 0 3.3 2 2 4L16 20.5c-1.5 2-4.5 2-6 0L1 6C-.3 4 .6 2 3 2z" fill="#2fa246"/><path d="M3 2h20c2.4 0 3.3 2 2 4H1C-.3 4 .6 2 3 2z" fill="#57cf70"/><path d="M1 6h8l4 16c-1.1 0-2.2-.500-3-1.5z" fill="#1d7a31"/></svg><svg class="nose" style="left:52%" viewBox="0 0 26 24" aria-hidden="true"><path d="M3 2h20c2.4 0 3.3 2 2 4L16 20.5c-1.5 2-4.5 2-6 0L1 6C-.3 4 .6 2 3 2z" fill="#2fa246"/><path d="M3 2h20c2.4 0 3.3 2 2 4H1C-.3 4 .6 2 3 2z" fill="#57cf70"/><path d="M1 6h8l4 16c-1.1 0-2.2-.500-3-1.5z" fill="#1d7a31"/></svg><svg class="nose" style="left:83%" viewBox="0 0 26 24" aria-hidden="true"><path d="M3 2h20c2.4 0 3.3 2 2 4L16 20.5c-1.5 2-4.5 2-6 0L1 6C-.3 4 .6 2 3 2z" fill="#2fa246"/><path d="M3 2h20c2.4 0 3.3 2 2 4H1C-.3 4 .6 2 3 2z" fill="#57cf70"/><path d="M1 6h8l4 16c-1.1 0-2.2-.500-3-1.5z" fill="#1d7a31"/></svg><div class="clip">C0042.MP4</div><div class="head" id="head"></div></div>
+<template id="nose-shape"><svg class="nose" viewBox="0 0 26 24" aria-hidden="true"><path d="M3 2h20c2.4 0 3.3 2 2 4L16 20.5c-1.5 2-4.5 2-6 0L1 6C-.3 4 .6 2 3 2z" fill="#2fa246"/><path d="M3 2h20c2.4 0 3.3 2 2 4H1C-.3 4 .6 2 3 2z" fill="#57cf70"/><path d="M1 6h8l4 16c-1.1 0-2.2-.500-3-1.5z" fill="#1d7a31"/></svg></template>
+</div></div>
+</div>
+<div class="wrap sheet">
+<section>
+<h2>Pick the one that fits how you work</h2>
+<div class="tools">
+<div class="tool"><h3>Premiere panel</h3><p>Select clips in the Project panel, press Scan to see what’s there, then Apply. One undo removes everything it added.</p><p class="get"><a href="premiere/">Set it up in Premiere</a></p></div>
+<div class="tool"><h3>Resolve panel</h3><p>One script that opens from the Workspace menu. It marks the clips in your media pool and the ones already cut into timelines.</p><p class="get"><a href="resolve/">Set it up in Resolve</a></p></div>
+<div class="tool"><h3>Shot Mark Embedder</h3><p>An app that makes a copy of each clip with the marks written inside. Use it when you hand footage to a Premiere editor who won’t install anything.</p><p class="get"><a href="https://github.com/lelanddutcher/SonyShotMarker/releases/download/v0.2.0/Shot-Mark-Embedder-v0.2.0.zip">Download for Mac</a><br><a href="https://github.com/lelanddutcher/SonyShotMarker/releases/download/v0.2.0/Shot-Mark-Embedder-Windows-v0.2.0.zip">Windows (experimental)</a></p></div>
+</div>
+</section>
+<section>
+<h2>The same four presses, in both editors</h2>
+<div class="two">
+<figure class="shot"><img src="site/premiere-markers.webp" width="770" height="332" loading="lazy" alt="Four Sony Shot Marks as green clip markers in the Premiere source monitor"><figcaption>Premiere, with each mark on the clip’s own ruler.</figcaption></figure>
+<figure class="shot"><img src="site/resolve-markers.webp" width="1886" height="930" loading="lazy" alt="Sony Shot Marks on a source clip and on the timeline in DaVinci Resolve"><figcaption>Resolve, on the source clip and on the clip in the timeline.</figcaption></figure>
+</div>
+</section>
+<section>
+<h2>It reads 283 KB of a 335 MB clip</h2>
+<p>Sony stores the marks in a small block after the video. The Premiere panel goes straight to that block, so a full card doesn’t mean a long wait.</p>
+<div class="scale" role="img" aria-label="A bar drawn to scale. The part that gets read is 0.08 percent of the file, a thin line at the right edge."><div class="file"></div><p><span>335 MB test clip, drawn to scale</span><b>the part it reads</b></p></div>
+</section>
+<section>
+<h2>First, give the camera a button</h2>
+<p>Shot Marks are off until you assign them to a button. It takes a minute, once.</p>
+<p class="path">MENU &gt; Setup &gt; Operation Customize &gt; Custom Key/Dial Set &gt; Add Shot Mark1</p>
+<p><a href="cameras/">See which Sony cameras have Shot Marks</a></p>
+</section>
+<section>
+<h2>Questions</h2>
+<div class="faq">
+<details><summary>Does it change my footage?</summary><p>No. The Premiere and Resolve panels open your files read-only and write nothing to them. The separate Shot Mark Embedder app does write files, but only copies. Check that the copies play before you delete any original.</p></details>
+<details><summary>Can I use it after I have started editing?</summary><p>Yes. In Resolve, leave “Also mark clips already cut into timelines” ticked, because Resolve does not pass new source markers on to clips you have already cut in. Running it twice is safe. It only adds the marks that are missing.</p></details>
+<details><summary>Does it work on proxies or transcodes?</summary><p>Usually not on its own, because converters tend to drop the metadata. Use the files straight off the card, or keep the camera’s M01.XML file next to the clip and the panels will read the marks from there.</p></details>
+<details><summary>Does it need an account or a connection?</summary><p>No. It runs on your computer, has no account and sends nothing anywhere. It is free under the MIT License.</p></details>
+<details><summary>Does it work with Canon, Nikon or Panasonic?</summary><p>No. It reads the Shot Mark data that Sony cameras write.</p></details>
+</div>
+</section>
+</div>
+</main>
+<footer><div class="wrap">
+<nav aria-label="Project"><a href="https://github.com/lelanddutcher/SonyShotMarker">Source code</a><a href="https://github.com/lelanddutcher/SonyShotMarker/releases">All downloads</a><a href="https://github.com/lelanddutcher/SonyShotMarker/issues">Report a problem</a><a href="https://github.com/lelanddutcher/SonyShotMarker/blob/main/LICENSE">MIT License</a></nav>
+<p>Made by <a href="https://lelanddutcher.com">Leland Dutcher</a>. An independent project, not made or endorsed by Sony, Adobe or Blackmagic Design. Their product names are trademarks of their owners.</p>
+</div></footer>
+<script src="site/demo.js" defer></script>
+</body>
+</html>

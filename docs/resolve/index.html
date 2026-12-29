@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Import Sony Shot Marks into DaVinci Resolve | Sony Shot Marker</title>
+<meta name="description" content="Sony’s own plugin doesn’t import Shot Marks into DaVinci Resolve. This free script does, on source clips and on clips already cut into a timeline.">
+<link rel="canonical" href="https://lelanddutcher.github.io/SonyShotMarker/resolve/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ec9db6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#d97d9b" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../site/icon.png" type="image/png">
+<link rel="stylesheet" href="../site/style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sony Shot Marker">
+<meta property="og:title" content="Import Sony Shot Marks into DaVinci Resolve | Sony Shot Marker">
+<meta property="og:description" content="Sony’s own plugin doesn’t import Shot Marks into DaVinci Resolve. This free script does, on source clips and on clips already cut into a timeline.">
+<meta property="og:url" content="https://lelanddutcher.github.io/SonyShotMarker/resolve/">
+<meta property="og:image" content="https://lelanddutcher.github.io/SonyShotMarker/site/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A cat with a green nose and its tongue out, above a timeline with four green markers">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Does it work in the free version of DaVinci Resolve?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. If your Resolve can’t open the panel window, the script still runs and prints its results in Workspace > Console."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Why not import a file with the markers already inside?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Resolve doesn’t read markers from media files, however they are written. They have to be added through its scripting menu, which is what this does."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Nothing happens when I run it. Where do I look?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Open Workspace > Console. If you see “Sony Shot Marker - starting...”, the script ran and any error is printed below that line. If the Console is empty, the file is in the wrong folder."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I run it more than once?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. It only adds marks that aren’t there yet."
+   }
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Sony Shot Marker",
+   "item": "https://lelanddutcher.github.io/SonyShotMarker/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "DaVinci Resolve",
+   "item": "https://lelanddutcher.github.io/SonyShotMarker/resolve/"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="../"><img src="../site/icon.png" alt="" width="38" height="38">Sony Shot Marker</a><nav aria-label="Pages"><a href="../premiere/">Premiere</a><a href="../resolve/" aria-current="page">DaVinci Resolve</a><a href="../cameras/">Cameras</a><a href="../catalyst-prepare-plugin/">Sony’s plugin</a><a href="https://github.com/lelanddutcher/SonyShotMarker">GitHub</a></nav></div></header>
+<main>
+<div class="page-head"><div class="wrap"><h1>Import Sony Shot Marks into DaVinci Resolve</h1><p>Resolve doesn’t read Shot Marks, and Sony says its own plugin doesn’t import them there either. This free script adds them as clip markers.</p><div class="actions"><a class="btn" href="https://github.com/lelanddutcher/SonyShotMarker/releases/download/plugins-v1.0.0/Sony-Shot-Marker-Resolve-1.0.0.zip">Download with installer (.zip)</a><a class="btn alt" href="https://github.com/lelanddutcher/SonyShotMarker/releases/download/plugins-v1.0.0/SonyShotMarker.py">Just the script (.py)</a></div></div></div>
+<div class="wrap sheet">
+<section><h2>Install it</h2>
+<p>Unzip the download and run <code>install_resolve_macos.sh</code> on a Mac or <code>install_resolve_windows.ps1</code> on Windows. Or copy <code>SonyShotMarker.py</code> into this folder yourself:</p>
+<h3>Mac</h3><p class="path">~/Library/Application Support/Blackmagic Design/DaVinci Resolve/Fusion/Scripts/Utility/</p>
+<h3>Windows</h3><p class="path">%APPDATA%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Scripts\Utility\</p>
+<p class="small">The Mac Library folder is hidden. In Finder press Cmd+Shift+G and paste the path. You don’t need to restart Resolve.</p>
+</section>
+<section><h2>Add your marks</h2>
+<div class="two"><ol class="steps">
+<li><p>Import your Sony clips into the media pool.</p></li>
+<li><p>Open <strong>Workspace &gt; Scripts &gt; SonyShotMarker</strong>.</p></li>
+<li><p>Press <strong>Scan</strong> to see what it finds. Nothing changes yet.</p></li>
+<li><p>Press <strong>Apply Shot Marks</strong>.</p></li>
+</ol>
+<figure class="shot"><img src="../site/resolve-panel.webp" width="640" height="551" loading="lazy" alt="The Sony Shot Marker window in DaVinci Resolve"></figure></div>
+</section>
+<section><h2>Already started cutting?</h2>
+<p>Leave <strong>Also mark clips already cut into timelines</strong> ticked. Resolve doesn’t pass a source clip’s new markers on to clips you have already edited in, so the script marks those too.</p>
+<figure class="shot"><img src="../site/resolve-markers.webp" width="1886" height="930" loading="lazy" alt="Sony Shot Marks on a source clip and on the same clip in a DaVinci Resolve timeline"></figure></section>
+<section><h2>Questions</h2><div class="faq">
+<details><summary>Does it work in the free version of DaVinci Resolve?</summary><p>Yes. If your Resolve can’t open the panel window, the script still runs and prints its results in Workspace &gt; Console.</p></details>
+<details><summary>Why not import a file with the markers already inside?</summary><p>Resolve doesn’t read markers from media files, however they are written. They have to be added through its scripting menu, which is what this does.</p></details>
+<details><summary>Nothing happens when I run it. Where do I look?</summary><p>Open Workspace &gt; Console. If you see “Sony Shot Marker - starting...”, the script ran and any error is printed below that line. If the Console is empty, the file is in the wrong folder.</p></details>
+<details><summary>Can I run it more than once?</summary><p>Yes. It only adds marks that aren’t there yet.</p></details>
+</div></section>
+</div></main>
+<footer><div class="wrap">
+<nav aria-label="Project"><a href="https://github.com/lelanddutcher/SonyShotMarker">Source code</a><a href="https://github.com/lelanddutcher/SonyShotMarker/releases">All downloads</a><a href="https://github.com/lelanddutcher/SonyShotMarker/issues">Report a problem</a><a href="https://github.com/lelanddutcher/SonyShotMarker/blob/main/LICENSE">MIT License</a></nav>
+<p>Made by <a href="https://lelanddutcher.com">Leland Dutcher</a>. An independent project, not made or endorsed by Sony, Adobe or Blackmagic Design. Their product names are trademarks of their owners.</p>
+</div></footer>
+
+</body>
+</html>
